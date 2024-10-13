@@ -5,6 +5,7 @@
 | Jhoan Sarmiento    | jf.sarmiento23@uniandes.edu.co  |
 | Diego Niño       | da.ninoa1@uniandes.edu.co       |
 
+
 ## Funcionalidades Identificadas
 
 1. **Creación de Publicaciones**: Permite a los usuarios crear, editar y publicar entradas de blog con contenido personalizado, imágenes, y etiquetas.
