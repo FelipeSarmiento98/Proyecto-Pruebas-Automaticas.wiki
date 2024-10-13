@@ -18,7 +18,7 @@
 
 5. **Gestión de Usuarios (Staff)**: Permite a los administradores gestionar roles y permisos de diferentes usuarios que colaboran en el contenido (editores, escritores, administradores).
 
-6. **Búsqueda de Contenidos**: Ghost incluye una barra de búsqueda para que los usuarios puedan encontrar fácilmente publicaciones específicas en el blog, ayudando a mejorar la navegación y experiencia del lector.
+6. **Búsqueda de Contenidos**: Incluye una barra de búsqueda para que los usuarios puedan encontrar fácilmente publicaciones específicas en el blog, ayudando a mejorar la navegación y experiencia del lector.
 
 7. **Crear Cuenta de Administrador**: Funcionalidad que permite crear una cuenta de administrador al iniciar Ghost por primera vez, donde se establece el nombre, correo electrónico y contraseña para el control total del sitio.
 
