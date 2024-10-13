@@ -28,4 +28,4 @@
 
 10. **Importar y Exportar**: Facilita la exportación de contenido como respaldo y la importación de datos en caso de restauración o migración de información.
 
-**[Inventario de Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/da_ninoa1_uniandes_edu_co/EVmvdfru4jRHk_hQYhjpUlEBOEzc7JPA-XhjnrGwHWnWww?e=1cZvQ0)**
+## **[Inventario de Pruebas Exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/da_ninoa1_uniandes_edu_co/EVmvdfru4jRHk_hQYhjpUlEBOEzc7JPA-XhjnrGwHWnWww?e=1cZvQ0)**
