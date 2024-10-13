@@ -24,7 +24,7 @@
 
 8. **Login (Inicio de Sesión)**: Permite a los administradores y colaboradores acceder al panel de control de Ghost con su correo electrónico y contraseña para gestionar el contenido y las configuraciones del sitio.
 
-9. **Dashboards**: Proporciona visualizaciones con métricas y estadísticas sobre el rendimiento del sitio, como el número de visitas, publicaciones más populares, y otras métricas clave.
+9. **General Setting (Gestionar Parámetros de configuración):** Proporciona toda la información útil y algunas configuraciones del sitio, que pueden ser establecidas por el usuario.
 
 10. **Importar y Exportar**: Facilita la exportación de contenido como respaldo y la importación de datos en caso de restauración o migración de información.
 
